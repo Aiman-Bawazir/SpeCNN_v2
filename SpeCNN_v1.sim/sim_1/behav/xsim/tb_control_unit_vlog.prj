@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../SpeCNN_v1.srcs/sources_1/new/activation_block_32b.v" \
+"../../../../SpeCNN_v1.srcs/sources_1/new/control_unit.v" \
+"../../../../SpeCNN_v1.srcs/sim_1/new/tb_control_unit.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

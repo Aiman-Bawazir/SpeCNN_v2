@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_spectral_cnn_layer_clean_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_spectral_cnn_layer_clean" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="12.015001 us"></ZoomEndTime>
+      <Cursor1Time time="3.785000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="305"></NameColumnWidth>
+      <ValueColumnWidth column_width="248"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="74" />
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/current_ctrl_state" type="array">
+      <obj_property name="ElementShortName">current_ctrl_state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">current_ctrl_state[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider334">
+      <obj_property name="label">Signals</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/load_kernel_en" type="logic">
+      <obj_property name="ElementShortName">load_kernel_en</obj_property>
+      <obj_property name="ObjectShortName">load_kernel_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/fft_start_cmd" type="logic">
+      <obj_property name="ElementShortName">fft_start_cmd</obj_property>
+      <obj_property name="ObjectShortName">fft_start_cmd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/fft_overall_done" type="logic">
+      <obj_property name="ElementShortName">fft_overall_done</obj_property>
+      <obj_property name="ObjectShortName">fft_overall_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/ewm_start_cmd" type="logic">
+      <obj_property name="ElementShortName">ewm_start_cmd</obj_property>
+      <obj_property name="ObjectShortName">ewm_start_cmd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/ewm_overall_done_sig" type="logic">
+      <obj_property name="ElementShortName">ewm_overall_done_sig</obj_property>
+      <obj_property name="ObjectShortName">ewm_overall_done_sig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/top_layer_done_dut" type="logic">
+      <obj_property name="ElementShortName">top_layer_done_dut</obj_property>
+      <obj_property name="ObjectShortName">top_layer_done_dut</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider656">
+      <obj_property name="label">Kernel SRAM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/kernel_sram_inst_top_level/write_enable" type="logic">
+      <obj_property name="ElementShortName">write_enable</obj_property>
+      <obj_property name="ObjectShortName">write_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/kernel_sram_inst_top_level/read_enable" type="logic">
+      <obj_property name="ElementShortName">read_enable</obj_property>
+      <obj_property name="ObjectShortName">read_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/kernel_sram_inst_top_level/address" type="array">
+      <obj_property name="ElementShortName">address[6:0]</obj_property>
+      <obj_property name="ObjectShortName">address[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/kernel_sram_inst_top_level/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/kernel_sram_inst_top_level/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider652">
+      <obj_property name="label">EWM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/current_fft_real_op" type="array">
+      <obj_property name="ElementShortName">current_fft_real_op[15:0]</obj_property>
+      <obj_property name="ObjectShortName">current_fft_real_op[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/current_fft_imag_op" type="array">
+      <obj_property name="ElementShortName">current_fft_imag_op[15:0]</obj_property>
+      <obj_property name="ObjectShortName">current_fft_imag_op[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/current_kernel_real_op" type="array">
+      <obj_property name="ElementShortName">current_kernel_real_op[15:0]</obj_property>
+      <obj_property name="ObjectShortName">current_kernel_real_op[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/current_kernel_imag_op" type="array">
+      <obj_property name="ElementShortName">current_kernel_imag_op[15:0]</obj_property>
+      <obj_property name="ObjectShortName">current_kernel_imag_op[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/mult_start_signal" type="logic">
+      <obj_property name="ElementShortName">mult_start_signal</obj_property>
+      <obj_property name="ObjectShortName">mult_start_signal</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/mult_done_signal" type="logic">
+      <obj_property name="ElementShortName">mult_done_signal</obj_property>
+      <obj_property name="ObjectShortName">mult_done_signal</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/ewm_result_real_out" type="array">
+      <obj_property name="ElementShortName">ewm_result_real_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ewm_result_real_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/ewm_inst_top_level/ewm_result_imag_out" type="array">
+      <obj_property name="ElementShortName">ewm_result_imag_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ewm_result_imag_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/activated_real_w" type="array">
+      <obj_property name="ElementShortName">activated_real_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">activated_real_w[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/activated_imag_w" type="array">
+      <obj_property name="ElementShortName">activated_imag_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">activated_imag_w[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider653">
+      <obj_property name="label">Output SRAM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/output_sram_inst_top_level/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[63:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/output_sram_inst_top_level/write_enable" type="logic">
+      <obj_property name="ElementShortName">write_enable</obj_property>
+      <obj_property name="ObjectShortName">write_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/control_inst_top_level/output_store_idx_counter" type="array">
+      <obj_property name="ElementShortName">output_store_idx_counter[6:0]</obj_property>
+      <obj_property name="ObjectShortName">output_store_idx_counter[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider335">
+      <obj_property name="label">Cycles counter</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/cycle_counter_g" type="array">
+      <obj_property name="ElementShortName">cycle_counter_g[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cycle_counter_g[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/start_cycle" type="array">
+      <obj_property name="ElementShortName">start_cycle[31:0]</obj_property>
+      <obj_property name="ObjectShortName">start_cycle[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/end_cycle" type="array">
+      <obj_property name="ElementShortName">end_cycle[31:0]</obj_property>
+      <obj_property name="ObjectShortName">end_cycle[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider111">
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/din_real_0" type="array">
+      <obj_property name="ElementShortName">din_real_0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">din_real_0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/din_real_1" type="array">
+      <obj_property name="ElementShortName">din_real_1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">din_real_1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/din_real_2" type="array">
+      <obj_property name="ElementShortName">din_real_2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">din_real_2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/din_real_3" type="array">
+      <obj_property name="ElementShortName">din_real_3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">din_real_3[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_0" type="array">
+      <obj_property name="ElementShortName">dout_real_0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_1" type="array">
+      <obj_property name="ElementShortName">dout_real_1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_2" type="array">
+      <obj_property name="ElementShortName">dout_real_2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_3" type="array">
+      <obj_property name="ElementShortName">dout_real_3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_3[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_4" type="array">
+      <obj_property name="ElementShortName">dout_real_4[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_4[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_5" type="array">
+      <obj_property name="ElementShortName">dout_real_5[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_5[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_6" type="array">
+      <obj_property name="ElementShortName">dout_real_6[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_6[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_7" type="array">
+      <obj_property name="ElementShortName">dout_real_7[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_7[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_8" type="array">
+      <obj_property name="ElementShortName">dout_real_8[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_8[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_9" type="array">
+      <obj_property name="ElementShortName">dout_real_9[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_9[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_10" type="array">
+      <obj_property name="ElementShortName">dout_real_10[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_10[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_11" type="array">
+      <obj_property name="ElementShortName">dout_real_11[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_11[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_12" type="array">
+      <obj_property name="ElementShortName">dout_real_12[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_12[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_13" type="array">
+      <obj_property name="ElementShortName">dout_real_13[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_13[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_14" type="array">
+      <obj_property name="ElementShortName">dout_real_14[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_14[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_real_15" type="array">
+      <obj_property name="ElementShortName">dout_real_15[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_real_15[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_0" type="array">
+      <obj_property name="ElementShortName">dout_imag_0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_1" type="array">
+      <obj_property name="ElementShortName">dout_imag_1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_2" type="array">
+      <obj_property name="ElementShortName">dout_imag_2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_3" type="array">
+      <obj_property name="ElementShortName">dout_imag_3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_3[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_4" type="array">
+      <obj_property name="ElementShortName">dout_imag_4[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_4[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_5" type="array">
+      <obj_property name="ElementShortName">dout_imag_5[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_5[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_6" type="array">
+      <obj_property name="ElementShortName">dout_imag_6[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_6[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_7" type="array">
+      <obj_property name="ElementShortName">dout_imag_7[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_7[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_8" type="array">
+      <obj_property name="ElementShortName">dout_imag_8[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_8[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_9" type="array">
+      <obj_property name="ElementShortName">dout_imag_9[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_9[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_10" type="array">
+      <obj_property name="ElementShortName">dout_imag_10[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_10[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_11" type="array">
+      <obj_property name="ElementShortName">dout_imag_11[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_11[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_12" type="array">
+      <obj_property name="ElementShortName">dout_imag_12[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_12[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_13" type="array">
+      <obj_property name="ElementShortName">dout_imag_13[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_13[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_14" type="array">
+      <obj_property name="ElementShortName">dout_imag_14[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_14[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/dout_imag_15" type="array">
+      <obj_property name="ElementShortName">dout_imag_15[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dout_imag_15[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spectral_cnn_layer_clean/dut/fft_inst_top_level/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+</wave_config>

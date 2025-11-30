@@ -1,0 +1,18 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sim_1/new/tb_control_unit.v,1749060949,verilog,,,,tb_control_unit,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sim_1/new/tb_spectral_cnn_layer_full.v,1750061444,verilog,,,,tb_spectral_cnn_layer_clean,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/activation_block_32b.v,1749396680,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/control_unit.v,,activation_block_32b,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/control_unit.v,1749396659,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sim_1/new/tb_control_unit.v,,control_unit,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/ewm_block.v,1749394860,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_4point_1.v,,ewm_block,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_4point_1.v,1749106551,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_4point_2.v,,fft_4point_1,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_4point_2.v,1749106562,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_4x4_2d.v,,fft_4point_2,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_4x4_2d.v,1749106652,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_control_unit.v,,fft_4x4_2d,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_control_unit.v,1749106594,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_data_unit.v,,fft_control_unit,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fft_data_unit.v,1749106626,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fixed_point_complex_multiplier_16b_32b_out.v,,fft_data_unit,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/fixed_point_complex_multiplier_16b_32b_out.v,1748970364,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/spectral_cnn_layer.v,,fixed_point_complex_multiplier_16b_32b_out,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/spectral_cnn_layer.v,1749401113,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/sram_sync_single_port.v,,spectral_cnn_layer,,,,,,,,
+C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sources_1/new/sram_sync_single_port.v,1749396698,verilog,,C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sim_1/new/tb_spectral_cnn_layer_full.v,,sram_sync_single_port,,,,,,,,

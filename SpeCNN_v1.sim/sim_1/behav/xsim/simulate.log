@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+================================================
+[0 ns] Starting Control Unit Testbench (Corrected Mock)...
+================================================
+[70000 ns] Reset Released.
+[70000 ns] Test Case 1: Kernel Loading...
+[1985000 ns] Kernel Loading Test Finished.
+[2035000 ns] Test Case 2: Full Layer Processing...
+[10955000 ns] Control Unit Test: Layer processing DONE in 892 cycles.
+================================================
+[11055000 ns] Control Unit Testbench Finished.
+================================================
+$finish called at time : 11055 ns : File "C:/Users/mhmou/Documents/2_Projects/1. Vivado/SpeCNN_v1/SpeCNN_v1.srcs/sim_1/new/tb_control_unit.v" Line 236

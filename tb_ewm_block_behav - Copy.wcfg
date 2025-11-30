@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_control_unit_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_control_unit" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="10,830.583 ns"></ZoomStartTime>
+      <ZoomEndTime time="11,147.884 ns"></ZoomEndTime>
+      <Cursor1Time time="10,980.883 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="321"></NameColumnWidth>
+      <ValueColumnWidth column_width="215"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="83" />
+   <wvobject fp_name="/tb_control_unit/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/top_start_tb" type="logic">
+      <obj_property name="ElementShortName">top_start_tb</obj_property>
+      <obj_property name="ObjectShortName">top_start_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/load_kernel_en_tb" type="logic">
+      <obj_property name="ElementShortName">load_kernel_en_tb</obj_property>
+      <obj_property name="ObjectShortName">load_kernel_en_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/current_ctrl_state" type="array">
+      <obj_property name="ElementShortName">current_ctrl_state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">current_ctrl_state[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider125">
+      <obj_property name="label">Inputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_0" type="array">
+      <obj_property name="ElementShortName">raw_in_0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_1" type="array">
+      <obj_property name="ElementShortName">raw_in_1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_2" type="array">
+      <obj_property name="ElementShortName">raw_in_2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_3" type="array">
+      <obj_property name="ElementShortName">raw_in_3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_3[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_4" type="array">
+      <obj_property name="ElementShortName">raw_in_4[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_4[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_5" type="array">
+      <obj_property name="ElementShortName">raw_in_5[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_5[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_6" type="array">
+      <obj_property name="ElementShortName">raw_in_6[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_6[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_7" type="array">
+      <obj_property name="ElementShortName">raw_in_7[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_7[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_8" type="array">
+      <obj_property name="ElementShortName">raw_in_8[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_8[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_9" type="array">
+      <obj_property name="ElementShortName">raw_in_9[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_9[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_10" type="array">
+      <obj_property name="ElementShortName">raw_in_10[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_10[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_11" type="array">
+      <obj_property name="ElementShortName">raw_in_11[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_11[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_12" type="array">
+      <obj_property name="ElementShortName">raw_in_12[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_12[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_13" type="array">
+      <obj_property name="ElementShortName">raw_in_13[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_13[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_14" type="array">
+      <obj_property name="ElementShortName">raw_in_14[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_14[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/raw_in_15" type="array">
+      <obj_property name="ElementShortName">raw_in_15[15:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_in_15[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider110">
+      <obj_property name="label">Kernel Loading</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/kernel_data_in_bus_tb" type="array">
+      <obj_property name="ElementShortName">kernel_data_in_bus_tb[15:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_data_in_bus_tb[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/kernel_load_addr_bus_tb" type="array">
+      <obj_property name="ElementShortName">kernel_load_addr_bus_tb[6:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_load_addr_bus_tb[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/kernel_sram_we_dut" type="logic">
+      <obj_property name="ElementShortName">kernel_sram_we_dut</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_we_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/kernel_sram_addr_dut" type="array">
+      <obj_property name="ElementShortName">kernel_sram_addr_dut[6:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_addr_dut[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/kernel_sram_data_out_dut" type="array">
+      <obj_property name="ElementShortName">kernel_sram_data_out_dut[31:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_data_out_dut[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider116">
+      <obj_property name="label">FFT control</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_start_cmd" type="logic">
+      <obj_property name="ElementShortName">fft_start_cmd</obj_property>
+      <obj_property name="ObjectShortName">fft_start_cmd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_din0" type="array">
+      <obj_property name="ElementShortName">fft_din0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_din0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_din1" type="array">
+      <obj_property name="ElementShortName">fft_din1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_din1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_din2" type="array">
+      <obj_property name="ElementShortName">fft_din2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_din2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_din3" type="array">
+      <obj_property name="ElementShortName">fft_din3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_din3[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider117">
+      <obj_property name="label">FFT sram store output</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/fft_sram_we_dut" type="logic">
+      <obj_property name="ElementShortName">fft_sram_we_dut</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_we_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/fft_sram_addr_dut" type="array">
+      <obj_property name="ElementShortName">fft_sram_addr_dut[3:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_addr_dut[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/fft_sram_data_out_dut" type="array">
+      <obj_property name="ElementShortName">fft_sram_data_out_dut[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_data_out_dut[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r0" type="array">
+      <obj_property name="ElementShortName">fft_out_r0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r1" type="array">
+      <obj_property name="ElementShortName">fft_out_r1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r2" type="array">
+      <obj_property name="ElementShortName">fft_out_r2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r3" type="array">
+      <obj_property name="ElementShortName">fft_out_r3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r3[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r4" type="array">
+      <obj_property name="ElementShortName">fft_out_r4[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r4[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r5" type="array">
+      <obj_property name="ElementShortName">fft_out_r5[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r5[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r6" type="array">
+      <obj_property name="ElementShortName">fft_out_r6[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r6[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r7" type="array">
+      <obj_property name="ElementShortName">fft_out_r7[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r7[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r8" type="array">
+      <obj_property name="ElementShortName">fft_out_r8[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r8[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r9" type="array">
+      <obj_property name="ElementShortName">fft_out_r9[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r9[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r10" type="array">
+      <obj_property name="ElementShortName">fft_out_r10[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r10[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r11" type="array">
+      <obj_property name="ElementShortName">fft_out_r11[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r11[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r12" type="array">
+      <obj_property name="ElementShortName">fft_out_r12[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r12[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r13" type="array">
+      <obj_property name="ElementShortName">fft_out_r13[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r13[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r14" type="array">
+      <obj_property name="ElementShortName">fft_out_r14[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r14[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_r15" type="array">
+      <obj_property name="ElementShortName">fft_out_r15[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_r15[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i0" type="array">
+      <obj_property name="ElementShortName">fft_out_i0[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i0[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i1" type="array">
+      <obj_property name="ElementShortName">fft_out_i1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i2" type="array">
+      <obj_property name="ElementShortName">fft_out_i2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i3" type="array">
+      <obj_property name="ElementShortName">fft_out_i3[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i3[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i4" type="array">
+      <obj_property name="ElementShortName">fft_out_i4[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i4[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i5" type="array">
+      <obj_property name="ElementShortName">fft_out_i5[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i5[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i6" type="array">
+      <obj_property name="ElementShortName">fft_out_i6[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i6[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i7" type="array">
+      <obj_property name="ElementShortName">fft_out_i7[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i7[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i8" type="array">
+      <obj_property name="ElementShortName">fft_out_i8[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i8[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i9" type="array">
+      <obj_property name="ElementShortName">fft_out_i9[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i9[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i10" type="array">
+      <obj_property name="ElementShortName">fft_out_i10[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i10[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i11" type="array">
+      <obj_property name="ElementShortName">fft_out_i11[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i11[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i12" type="array">
+      <obj_property name="ElementShortName">fft_out_i12[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i12[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i13" type="array">
+      <obj_property name="ElementShortName">fft_out_i13[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i13[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i14" type="array">
+      <obj_property name="ElementShortName">fft_out_i14[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i14[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/fft_out_i15" type="array">
+      <obj_property name="ElementShortName">fft_out_i15[15:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_out_i15[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider118">
+      <obj_property name="label">EWM control Output</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/ewm_start_cmd_dut" type="logic">
+      <obj_property name="ElementShortName">ewm_start_cmd_dut</obj_property>
+      <obj_property name="ObjectShortName">ewm_start_cmd_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/ewm_overall_done_sig" type="logic">
+      <obj_property name="ElementShortName">ewm_overall_done_sig</obj_property>
+      <obj_property name="ObjectShortName">ewm_overall_done_sig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/dut_cu/ewm_data_out_valid_sig" type="logic">
+      <obj_property name="ElementShortName">ewm_data_out_valid_sig</obj_property>
+      <obj_property name="ObjectShortName">ewm_data_out_valid_sig</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider119">
+      <obj_property name="label">Output SRAM Store Outputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/output_sram_we_dut" type="logic">
+      <obj_property name="ElementShortName">output_sram_we_dut</obj_property>
+      <obj_property name="ObjectShortName">output_sram_we_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/output_sram_addr_dut" type="array">
+      <obj_property name="ElementShortName">output_sram_addr_dut[6:0]</obj_property>
+      <obj_property name="ObjectShortName">output_sram_addr_dut[6:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/output_sram_data_out_dut" type="array">
+      <obj_property name="ElementShortName">output_sram_data_out_dut[63:0]</obj_property>
+      <obj_property name="ObjectShortName">output_sram_data_out_dut[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider185">
+      <obj_property name="label">Mocked Inputs from Sub-modules</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/fft_overall_done_stim" type="logic">
+      <obj_property name="ElementShortName">fft_overall_done_stim</obj_property>
+      <obj_property name="ObjectShortName">fft_overall_done_stim</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/ewm_data_out_valid_sig_stim" type="logic">
+      <obj_property name="ElementShortName">ewm_data_out_valid_sig_stim</obj_property>
+      <obj_property name="ObjectShortName">ewm_data_out_valid_sig_stim</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/ewm_overall_done_sig_stim" type="logic">
+      <obj_property name="ElementShortName">ewm_overall_done_sig_stim</obj_property>
+      <obj_property name="ObjectShortName">ewm_overall_done_sig_stim</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_control_unit/top_layer_done_dut" type="logic">
+      <obj_property name="ElementShortName">top_layer_done_dut</obj_property>
+      <obj_property name="ObjectShortName">top_layer_done_dut</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_spectral_cnn_layer_clean_behav/xsimk.exe -simmode gui -wdb tb_spectral_cnn_layer_clean_behav.wdb -simrunnum 0 -socket 65403
+Design successfully loaded
+Design Loading Memory Usage: 29764 KB (Peak: 29764 KB)
+Design Loading CPU Usage: 1749 ms
+Simulation completed
+Simulation Memory Usage: 31076 KB (Peak: 31076 KB)
+Simulation CPU Usage: 1968 ms
